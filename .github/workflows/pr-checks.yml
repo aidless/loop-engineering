@@ -46,3 +46,5 @@ jobs:
         env:
           PYTHONPATH: ${{ github.workspace }}:${{ github.workspace }}/src
         run: python -m pytest -q --maxfail=1
+      - name: make check
+        run: make check
